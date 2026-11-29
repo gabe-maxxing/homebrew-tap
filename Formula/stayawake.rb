@@ -1,9 +1,9 @@
 class Stayawake < Formula
   desc "Command-line switch for macOS sleep"
-  homepage "https://github.com/Gabriellvl/stayawake"
-  url "https://github.com/Gabriellvl/stayawake/releases/download/v1.1.0/stayawake"
-  version "1.1.0"
-  sha256 "08985539ff3c7d881a695d3aaf4d7cb039803b79149e9f29fa7d2332cb9e8c4b"
+  homepage "https://github.com/gabe-maxxing/stayawake"
+  url "https://github.com/gabe-maxxing/stayawake/releases/download/v1.2.0/stayawake"
+  version "1.2.0"
+  sha256 "2f035d48190c0d3abc785affcff78773e72f978fd88df3884fb477261809bcbb"
   license "MIT"
 
   depends_on :macos
